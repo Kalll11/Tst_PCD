@@ -1,0 +1,11 @@
+{
+  "baseline": {
+    "diff_thr": 35,
+    "occ_thr": 0.3
+  },
+  "usulan": {
+    "diff_thr": 15,
+    "occ_thr": 0.1
+  },
+  "dikunci_pada": null
+}
